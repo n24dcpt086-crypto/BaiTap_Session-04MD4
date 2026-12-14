@@ -1,0 +1,31 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<project version="4">
+  <component name="CompilerConfiguration">
+    <annotationProcessing>
+      <profile name="Gradle Imported" enabled="true">
+        <outputRelativeToContentRoot value="true" />
+        <processorPath useClasspath="false">
+          <entry name="$USER_HOME$/.gradle/caches/modules-2/files-2.1/org.projectlombok/lombok/1.18.48/6858f13541bab505384f07053c5a7b539bbfd3e3/lombok-1.18.48.jar" />
+        </processorPath>
+        <module name="product-server.test" />
+        <module name="product-server.main" />
+      </profile>
+    </annotationProcessing>
+  </component>
+  <component name="JavacSettings">
+    <option name="ADDITIONAL_OPTIONS_OVERRIDE">
+      <module name="customer-server" options="-parameters" />
+      <module name="customer-server.main" options="-parameters" />
+      <module name="customer-server.test" options="-parameters" />
+      <module name="euruke-server" options="-parameters" />
+      <module name="euruke-server.main" options="-parameters" />
+      <module name="euruke-server.test" options="-parameters" />
+      <module name="order-server" options="-parameters" />
+      <module name="order-server.main" options="-parameters" />
+      <module name="order-server.test" options="-parameters" />
+      <module name="product-server" options="-parameters" />
+      <module name="product-server.main" options="-parameters" />
+      <module name="product-server.test" options="-parameters" />
+    </option>
+  </component>
+</project>
